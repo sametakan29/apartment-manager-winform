@@ -1,10 +1,43 @@
-# donem2-proje-1
+# Site Manager — Assignment
 
-## Overview
+This project is a Windows Forms application written in C# for managing a residential site. It was created as a student assignment and provides separate screens for apartment and facility management, resident management, payment tracking, and pool/fitness usage tracking.
 
-donem2-proje-1 is a Windows Forms application for managing a residential site. It provides separate screens for apartment and facility management, resident management, payment tracking, and pool/fitness usage tracking.
+- **Course:** Spring 2024
 
-The application starts from the main `SiteYonetimi` form and opens these modules:
+## Contents
+
+```
+site-manager-winforms/
+├── Program.cs                  # Application entry point
+├── Forms/                      # UI screens
+├── Mekanlar/                   # Domain models for site areas
+├── Oturanlar/                  # Resident model classes
+└── DosyaIslemleri/             # File handling helpers
+```
+
+Data files created at runtime in the output folder:
+
+- `Mekan.txt` — Location records
+- `Oturan.txt` — Resident records
+- `Odeme.txt` — Payment records
+- `HavuzKul.txt` — Pool usage records
+- `Fitness.txt` — Fitness usage records
+
+## Requirements
+
+- Windows
+- .NET 9 SDK
+- Visual Studio with the Windows Forms workload
+
+## Build & Run
+
+1. Open the solution in Visual Studio.
+2. Set `site-manager-winforms` as the startup project.
+3. Build and run (F5 or Ctrl+F5).
+
+## Usage
+
+The application launches the main `SiteYonetimi` form, from which you can navigate to:
 
 - Apartment and facility management
 - Resident management
@@ -12,36 +45,15 @@ The application starts from the main `SiteYonetimi` form and opens these modules
 - Pool usage management
 - Fitness usage management
 
-## Project Structure
-
-- `donem2-proje-1/Program.cs` starts the WinForms application.
-- `donem2-proje-1/Forms/` contains the user interface screens.
-- `donem2-proje-1/Mekanlar/` contains the domain models for site areas.
-- `donem2-proje-1/Oturanlar/` contains resident model classes.
-- `donem2-proje-1/DosyaIslemleri/` contains file handling helpers.
-
-## Data Storage
-
-The application stores its data in plain text files such as:
-
-- `Mekan.txt`
-- `Oturan.txt`
-- `Odeme.txt`
-- `HavuzKul.txt`
-- `Fitness.txt`
-
-These files are created in the application output folder when the program runs.
-
-## Requirements
-
-- Windows
-- .NET 9 SDK
-- Visual Studio with Windows Forms support
-
-## Run
-
-Open the solution in Visual Studio and start the `donem2-proje-1` project.
-
 ## Notes
 
-Only the active WinForms project files are kept in the repository. The old root-level console copies were removed because they were not used by the solution.
+- This is an educational example and kept intentionally simple.
+- All data is persisted to plain text files in the application output folder.
+
+## Author
+
+Abdülsamet Akan
+
+## License
+
+[MIT](https://opensource.org/licenses/MIT)
